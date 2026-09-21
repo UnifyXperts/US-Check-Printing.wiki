@@ -36,7 +36,7 @@ Once installed, continue with [Setting Up a Check Template](/us-check-printing/s
 
 ## Guides
 
-- [Installation](/us-check-printing/installation)
+- [Installation](/US-Check-Printing/wiki/installation)
 - [Setting Up a Check Template](/us-check-printing/setting-up-a-check-template)
 - [Printing Checks](/us-check-printing/printing-checks)
 - [How Check Positioning Works](/us-check-printing/how-check-positioning-works)
