@@ -36,7 +36,7 @@ Once installed, continue with [Setting Up a Check Template](/us-check-printing/s
 
 ## Guides
 
-- [Installation](/UnifyXperts/US-Check-Printing/wiki/Installation)
+- [Installation](https://github.com/UnifyXperts/US-Check-Printing/wiki/Installation)
 - [Setting Up a Check Template](/us-check-printing/setting-up-a-check-template)
 - [Printing Checks](/us-check-printing/printing-checks)
 - [How Check Positioning Works](/us-check-printing/how-check-positioning-works)
